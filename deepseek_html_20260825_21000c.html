@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IQRA English Speaking Seminar</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            background: #f5f0eb;
+            color: #1a1a2e;
+            padding: 40px 20px;
+            line-height: 1.7;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+        .cover {
+            text-align: center;
+            padding: 60px 20px 40px;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: white;
+            border-radius: 20px;
+            margin-bottom: 40px;
+        }
+        .cover h1 {
+            font-size: 2.8em;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+        }
+        .cover .sub {
+            font-size: 1.3em;
+            color: #f5c842;
+            font-weight: 300;
+        }
+        .cover .tag {
+            font-size: 1.1em;
+            margin-top: 20px;
+            color: #ddd;
+        }
+        .section {
+            background: white;
+            border-radius: 16px;
+            padding: 30px 35px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.08);
+        }
+        .section h2 {
+            color: #1a1a2e;
+            font-size: 1.8em;
+            border-left: 6px solid #f5c842;
+            padding-left: 18px;
+            margin-bottom: 20px;
+        }
+        .section h3 {
+            color: #16213e;
+            font-size: 1.3em;
+            margin: 20px 0 12px;
+        }
+        .section h4 {
+            color: #0f3460;
+            font-size: 1.1em;
+            margin: 16px 0 8px;
+        }
+        .highlight {
+            background: #fef9e7;
+            padding: 4px 12px;
+            border-radius: 6px;
+            font-weight: 600;
+            color: #b7950b;
+        }
+        .tongue {
+            background: #1a1a2e;
+            color: #f5c842;
+            padding: 18px 25px;
+            border-radius: 12px;
+            font-size: 1.15em;
+            text-align: center;
+            margin: 20px 0;
+            font-style: italic;
+        }
+        .box {
+            background: #f8f6f3;
+            border-left: 4px solid #f5c842;
+            padding: 16px 22px;
+            margin: 15px 0;
+            border-radius: 0 10px 10px 0;
+        }
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 12px 0;
+        }
+        .grid-3 {
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            gap: 12px;
+            margin: 12px 0;
+        }
+        .card {
+            background: #f8f6f3;
+            padding: 14px 18px;
+            border-radius: 10px;
+            border: 1px solid #eee;
+        }
+        .card strong {
+            color: #1a1a2e;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 15px 0;
+            font-size: 0.95em;
+        }
+        th, td {
+            padding: 10px 14px;
+            border: 1px solid #ddd;
+            text-align: left;
+        }
+        th {
+            background: #1a1a2e;
+            color: white;
+        }
+        td {
+            background: #faf8f6;
+        }
+        .cta {
+            background: linear-gradient(135deg, #1a1a2e, #0f3460);
+            color: white;
+            text-align: center;
+            padding: 35px 25px;
+            border-radius: 16px;
+            margin-top: 30px;
+        }
+        .cta .phone {
+            font-size: 2em;
+            font-weight: 700;
+            color: #f5c842;
+            margin: 10px 0;
+        }
+        .cta .btn {
+            display: inline-block;
+            background: #f5c842;
+            color: #1a1a2e;
+            padding: 14px 40px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.2em;
+            text-decoration: none;
+            margin-top: 15px;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            color: #666;
+            font-size: 0.9em;
+            border-top: 2px solid #eee;
+        }
+        @media (max-width: 600px) {
+            .grid-2, .grid-3 { grid-template-columns: 1fr; }
+            .cover h1 { font-size: 1.8em; }
+            .section { padding: 20px; }
+        }
+        .ref-card {
+            background: #f0ede8;
+            padding: 20px 25px;
+            border-radius: 12px;
+            margin: 20px 0;
+        }
+        .ref-card h4 {
+            color: #1a1a2e;
+            margin-bottom: 10px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="cover">
+    <h1>🎓 IQRA</h1>
+    <p style="font-size:1.4em; letter-spacing:4px;">ENGLISH SPEAKING SEMINAR</p>
+    <p class="sub">"Learn English Today, Unlock Opportunities Tomorrow."</p>
+    <p style="margin-top:25px; font-size:1.1em;">Presented by <strong>Mudassir Khan</strong><br>English Trainer & Career Consultant</p>
+    <div style="margin-top:20px; background:rgba(255,255,255,0.1); padding:12px; border-radius:10px;">
+        📱 WhatsApp: <strong style="color:#f5c842;">+91 96651 34275</strong>
+    </div>
+</div>
+
+<!-- PART 1 -->
+<div class="section">
+    <h2>PART 1: THE OPENING</h2>
+    <p style="font-size:1.15em;"><strong>Assalamu Alaikum!</strong> Good morning everyone!</p>
+    <p>My name is Mudassir Khan. I'm an English trainer and career consultant. And today, I'm here with one simple mission — to show you how <strong>ONE skill</strong> can completely change your life.</p>
+    <p>But before I begin, I need your honest answers. Please raise your hand if...</p>
+    <div class="box">
+        <p><strong>Question 1:</strong> How many of you have a dream job in mind?</p>
+        <p><strong>Question 2:</strong> How many of you can walk into that company tomorrow and speak fluently in English for 10 minutes in front of the HR manager?</p>
+        <p><strong>Question 3:</strong> How many of you have felt that your English held you back — in an interview, a presentation, or even a simple conversation?</p>
+    </div>
+    <p style="font-size:1.2em; text-align:center; margin-top:15px;"><em>That gap — between your dream and your English — is exactly what I'm here to close today.</em></p>
+</div>
+
+<!-- AGENDA -->
+<div class="section">
+    <h2>WHAT WE'LL COVER TODAY</h2>
+    <div class="grid-2">
+        <div class="card">1. Why English is NOT optional anymore</div>
+        <div class="card">2. A little bit of English — so you can understand my teaching style</div>
+        <div class="card">3. What companies really want (Soft Skills)</div>
+        <div class="card">4. A story that will change your mind</div>
+        <div class="card">5. What IQRA offers you</div>
+        <div class="card">6. Your questions, my answers</div>
+    </div>
+</div>
+
+<!-- PART 2 -->
+<div class="section">
+    <h2>PART 2: WHY ENGLISH IS NOT OPTIONAL ANYMORE</h2>
+    <p>Friends, a BSc or MSc degree is wonderful. But here's the reality of today's job market...</p>
+    <p>Over <strong>1.5 crore graduates</strong> pass out every year in India. Companies have to choose. And when two candidates sit in front of them with equal marks and equal degrees — they choose the one who communicates better.</p>
+    <div class="box" style="text-align:center; font-size:1.3em; background:#1a1a2e; color:white; border-left-color:#f5c842;">
+        <p style="margin:0;">Your degree gets you into the room.<br><strong style="color:#f5c842;">Your English gets you the job.</strong></p>
+    </div>
+    <p>Now I know what some of you are thinking: <em>"Sir, I'm a science student. I'll work in a lab. I don't need English."</em></p>
+    <p>Let me respectfully disagree.</p>
+    <ul style="list-style:none; padding:0;">
+        <li style="padding:8px 0; border-bottom:1px solid #eee;">📄 Want to publish a research paper? <strong>Must be in English</strong></li>
+        <li style="padding:8px 0; border-bottom:1px solid #eee;">🏛️ Applying for DRDO, ISRO, CSIR? <strong>Interview is in English</strong></li>
+        <li style="padding:8px 0; border-bottom:1px solid #eee;">🌍 Going for Masters abroad — UK, USA, Canada? <strong>IELTS and TOEFL are in English</strong></li>
+        <li style="padding:8px 0; border-bottom:1px solid #eee;">🏥 Working in pharma, hospital, IT, or food testing? <strong>Client meetings and emails are all in English</strong></li>
+        <li style="padding:8px 0;">🗺️ Asking for directions, reading road signs, using government forms? <strong>English is everywhere</strong></li>
+    </ul>
+    <p style="margin-top:15px;">There is no high-paying career path in science today that does not require English. <strong>None.</strong></p>
+    <div class="box" style="background:#fef9e7;">
+        <p style="margin:0;">💡 Research shows that people who speak English fluently earn <strong>34% more salary</strong> than those who don't. Over 10 years, that's lakhs and lakhs of rupees difference.</p>
+    </div>
+</div>
+
+<!-- PART 3 -->
+<div class="section">
+    <h2>PART 3: LET'S LEARN A LITTLE ENGLISH</h2>
+    <p>Now let me show you how I teach. This is just a small sample of what we do at IQRA.</p>
+
+    <div class="tongue">🗣️ "She sells seashells by the seashore, but the seashells she sells are surely seashells."</div>
+    <div class="tongue" style="background:#0f3460;">🗣️ "I scream, you scream, we all scream for ice cream!"</div>
+
+    <h3>1. Sentence Structures That Actually Work</h3>
+
+    <h4>Invitations & Offers</h4>
+    <ul>
+        <li><em>"Would you like to grab lunch together?"</em> — Offering</li>
+        <li><em>"Would you like me to help you with that?"</em> — Offering help</li>
+        <li><em>"Do you want to come with us?"</em> — Casual invitation</li>
+    </ul>
+
+    <h4>Polite Requests</h4>
+    <ul>
+        <li><em>"Would you mind closing the door?"</em> — Very polite</li>
+        <li><em>"Could you send me the details?"</em> — Polite</li>
+        <li><em>"Do you mind waiting here?"</em> — Casual polite</li>
+    </ul>
+
+    <h4>Asking for Permission</h4>
+    <ul>
+        <li><em>"May I come in?"</em> — Formal</li>
+        <li><em>"Could I borrow your pen?"</em> — Polite</li>
+        <li><em>"Can I use your phone?"</em> — Casual</li>
+    </ul>
+
+    <h4>Giving Advice</h4>
+    <ul>
+        <li><em>"You should get some rest."</em> — Direct advice</li>
+        <li><em>"You might want to check the figures again."</em> — Soft advice</li>
+        <li><em>"You may want to reconsider that option."</em> — Professional advice</li>
+    </ul>
+
+    <h4>Expressing Opinions</h4>
+    <ul>
+        <li><em>"I think we should wait."</em> — Opinion</li>
+        <li><em>"I believe this is the right decision."</em> — Stronger opinion</li>
+    </ul>
+
+    <h4>Agreeing</h4>
+    <ul>
+        <li><em>"I completely agree."</em></li>
+        <li><em>"I couldn't agree more."</em></li>
+    </ul>
+
+    <hr style="margin:25px 0; border:0; border-top:2px dashed #ddd;">
+
+    <h3>2. The Translation Trap</h3>
+    <p>One of the biggest reasons you struggle to speak English fluently is that you're <strong>thinking in Hindi and translating every sentence into English</strong>.</p>
+    <p>That process creates a <strong>mental delay</strong>.</p>
+    <div class="box">
+        <p style="margin:0;"><strong>The solution?</strong> Train your brain to create English sentences directly from your ideas — without going through Hindi first.</p>
+    </div>
+    <div style="background:#f0ede8; padding:12px 18px; border-radius:10px; margin:10px 0;">
+        ❌ Hindi → Translate → English → Speak
+    </div>
+    <div style="background:#d4edda; padding:12px 18px; border-radius:10px; margin:10px 0;">
+        ✅ Idea → English → Speak
+    </div>
+    <div class="box" style="background:#1a1a2e; color:white; border-left-color:#f5c842;">
+        <p style="margin:0;"><strong>Your Turn:</strong> Answer this question in English. Don't translate. Don't overthink.</p>
+        <p style="margin:5px 0 0; font-style:italic; color:#f5c842;">"What is one thing you are grateful for today?"</p>
+    </div>
+
+    <hr style="margin:25px 0; border:0; border-top:2px dashed #ddd;">
+
+    <h3>3. Ask Yourself in English</h3>
+    <p>Throughout the day, ask yourself simple questions in English:</p>
+    <div class="grid-2">
+        <div class="card"><em>"What is my plan for today?"</em></div>
+        <div class="card"><em>"What do I need to accomplish today?"</em></div>
+        <div class="card"><em>"What did I do today?"</em></div>
+        <div class="card"><em>"What is one thing I am grateful for today?"</em></div>
+        <div class="card"><em>"Where would I like to go?"</em></div>
+        <div class="card"><em>"How is the weather today?"</em></div>
+        <div class="card"><em>"What am I going to do next?"</em></div>
+        <div class="card"><em>"How am I feeling right now?"</em></div>
+    </div>
+    <p><strong>Ask yourself directly in English — and answer yourself in English.</strong></p>
+
+    <div class="tongue" style="background:#1a1a2e;">🗣️ "How much wood would a woodchuck chuck if a woodchuck could chuck wood?"</div>
+
+    <hr style="margin:25px 0; border:0; border-top:2px dashed #ddd;">
+
+    <h3>4. What You Can Listen and Repeat in 30 Seconds</h3>
+    <p>Choose a short piece of English — 30 seconds to 1 minute — from a podcast, news, movie, or web series.</p>
+    <div class="box">
+        <p style="margin:0;"><strong>The Shadowing Technique:</strong></p>
+        <ol style="margin:8px 0 0 20px;">
+            <li>Listen</li>
+            <li>Pause</li>
+            <li>Repeat</li>
+            <li>Speak along with the speaker</li>
+        </ol>
+    </div>
+    <p><strong>Record yourself. Compare with the original. Notice the difference. Repeat.</strong></p>
+    <p>Just <strong>10–30 minutes every day, consistently</strong>, can make a huge difference.</p>
+
+    <hr style="margin:25px 0; border:0; border-top:2px dashed #ddd;">
+
+    <h3>5. Grammar Simplified</h3>
+    <p>You don't need to memorize twelve tenses or countless grammar rules. You need to understand <strong>three simple things</strong>.</p>
+
+    <h4>Time Markers Over Tense Rules</h4>
+    <p>Learn to recognize <strong>time markers</strong>:</p>
+    <p style="background:#f8f6f3; padding:12px; border-radius:8px;">Yesterday, today, tomorrow, now, later, soon, last week, next week, every day, recently, already, just, ago, before, after, earlier, later, in the past, in the future, since Monday, by tomorrow.</p>
+
+    <h4>Question Word Order</h4>
+    <p>Learn one basic structure: <strong>Do/Does + subject + base verb</strong> for present, and <strong>Did + subject + base verb</strong> for past.</p>
+    <ul>
+        <li><em>"Do you work here?"</em></li>
+        <li><em>"Does she speak English?"</em></li>
+        <li><em>"Did they call you?"</em></li>
+    </ul>
+
+    <h4>Subject-Verb Agreement</h4>
+    <ul>
+        <li>I work, you work, they work</li>
+        <li>But: <strong>he works, she works</strong></li>
+    </ul>
+
+    <hr style="margin:25px 0; border:0; border-top:2px dashed #ddd;">
+
+    <h3>6. Contract the Sentence</h3>
+    <div class="grid-3">
+        <div class="card"><strong>I will</strong> → I'll</div>
+        <div class="card"><strong>You will</strong> → You'll</div>
+        <div class="card"><strong>He will</strong> → He'll</div>
+        <div class="card"><strong>She will</strong> → She'll</div>
+        <div class="card"><strong>We will</strong> → We'll</div>
+        <div class="card"><strong>They will</strong> → They'll</div>
+    </div>
+
+    <h4>Common Casual American Short Forms</h4>
+    <div class="grid-3">
+        <div class="card"><strong>Want to</strong> → Wanna</div>
+        <div class="card"><strong>Going to</strong> → Gonna</div>
+        <div class="card"><strong>Got to</strong> → Gotta</div>
+        <div class="
